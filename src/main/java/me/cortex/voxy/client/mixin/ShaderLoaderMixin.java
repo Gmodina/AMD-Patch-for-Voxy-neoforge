@@ -17,14 +17,14 @@ public class ShaderLoaderMixin {
         // Check if the shader contains the code we want to patch
         // The target code is: float sp = texelFetch(hizDepthSampler, ivec2(x, y), ml).r;
         if (source != null && source.contains("float sp = texelFetch(hizDepthSampler, ivec2(x, y), ml).r;")) {
-             String fix = """
-                    float sp = texelFetch(hizDepthSampler, ivec2(x, y), ml).r;
-                    if (sp <= 0.0001f) {
-                        sp = 1.0f;
-                    }
-                    """;
-             String patched = source.replace("float sp = texelFetch(hizDepthSampler, ivec2(x, y), ml).r;", fix);
-             cir.setReturnValue(patched);
+            String fix = """
+                float sp = texelFetch(hizDepthSampler, ivec2(x, y), ml).r;
+                if (sp <= 0.0001f) {
+                    sp = 1.0f;
+                }
+                """;
+            String patched = source.replace("float sp = texelFetch(hizDepthSampler, ivec2(x, y), ml).r;", fix);
+            cir.setReturnValue(patched);
         }
     }
 }
