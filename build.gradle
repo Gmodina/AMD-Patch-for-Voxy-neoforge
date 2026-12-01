@@ -48,10 +48,9 @@ repositories {
 }
 
 dependencies {
-    // NOTE: Voxy does not ship a NeoForge build. This patcher contains no Voxy
-    // code (it only injects at runtime via Mixin), so there is nothing to
-    // depend on at compile time. The mixin target is referenced by string, and
-    // the injected method signature is described explicitly below.
+    // Voxy NeoForge build — local jar from libs/ directory
+    // Used for compile-time only; mixin will apply at runtime if Voxy is present
+    compileOnly files('libs/neo-voxy-0.4.11.jar')
 }
 
 processResources {
