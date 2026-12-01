@@ -1,0 +1,33 @@
+# This is an example modless descriptor for NeoForge 1.21.1
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "GPL-3.0-or-later"
+issueTrackerURL = "https://github.com/Marquinhos0550/amd-patch-for-voxy/issues"
+
+[[mods]]
+modId = "amd_patch_for_voxy"
+version = "${mod_version}"
+displayName = "AMD Patch for Voxy"
+description = '''
+Fixes rendering issues on AMD RX500 series cards for Voxy (NeoForge port).
+This is an unofficial standalone patcher; it requires the Voxy mod to be installed.
+'''
+logoFile = "assets/amd_patch_for_voxy/icon.png"
+
+[[dependencies.amd_patch_for_voxy]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.amd_patch_for_voxy]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+# Mixin configuration (loaded by NeoForge's embedded SpongePowered Mixin)
+[[mixins]]
+config = "amd-patch-for-voxy.mixins.json"
