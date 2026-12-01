@@ -48,9 +48,10 @@ repositories {
 }
 
 dependencies {
-    // NOTE: Voxy does not ship a NeoForge build, and this patcher contains no
-    // Voxy code (it only injects at runtime via Mixin), so there is nothing to
-    // depend on at compile time. The mixin targets are referenced by string.
+    // NOTE: Voxy does not ship a NeoForge build. This patcher contains no Voxy
+    // code (it only injects at runtime via Mixin), so there is nothing to
+    // depend on at compile time. The mixin target is referenced by string, and
+    // the injected method signature is described explicitly below.
 }
 
 processResources {
@@ -79,23 +80,5 @@ jar {
             "Implementation-Title"  : project.name,
             "Implementation-Version": project.version
         ])
-    }
-}
-
-// configure the maven publication
-publishing {
-    publications {
-        create("mavenJava", MavenPublication) {
-            artifactId = project.archives_base_name
-            from components.java
-        }
-    }
-
-    // See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
-    repositories {
-        // Add repositories to publish to here.
-        // Notice: This block does NOT have the same function as the block in the top level.
-        // The repositories here will be used for publishing your artifact, not for
-        // retrieving dependencies.
     }
 }
