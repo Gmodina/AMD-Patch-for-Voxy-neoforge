@@ -1,4 +1,4 @@
-# <img src="src/main/resources/assets/amd-patch-for-voxy/icon.png" width="64" valign="middle" alt="Logo"> AMD Patch for Voxy (Unofficial)
+# AMD Patch for Voxy Neoforge 1.21.1(Unofficial)
 
 **An open-source, standalone patcher to fix rendering issues with the Voxy mod on AMD GPUs.**
 
@@ -44,8 +44,8 @@ The community has reported successful tests on the following GPU architectures:
 
 ## Installation
 
-1.  Ensure you have installed the appropriate mod loader (Fabric) for your Minecraft version.
-2.  Download and install the **official Voxy mod** from its official source.
+1.  Ensure you have installed the appropriate mod loader (NeoForge) for your Minecraft version.
+2.  Download and install the **NeoForge Voxy mod**.
 3.  Download the latest release of `AMD-Patch-for-Voxy.jar` from the [Releases page](../../releases) of this repository.
 4.  Place **both** the official Voxy jar AND this patch jar into your `.minecraft/mods` folder.
 5.  Launch the game.
@@ -70,6 +70,7 @@ This project is licensed under the **GNU General Public License v3.0 (GPLv3)**.
 ## Credits
 
 * **Patch Author:** Marquinhos0550
+* **NeoForge port:** Gmodina
 * **Voxy Original Creator:** MCRcortex (All rights to the original Voxy mod belong to him).
 
 ---
