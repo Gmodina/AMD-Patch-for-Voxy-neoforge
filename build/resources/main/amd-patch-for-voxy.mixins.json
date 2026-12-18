@@ -1,0 +1,13 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.amdfix.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "client": [
+        "ShaderLoaderMixin",
+        "ShaderBuilderMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 0
+    }
+}
