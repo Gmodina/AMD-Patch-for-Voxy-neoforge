@@ -50,7 +50,7 @@ repositories {
 dependencies {
     // Voxy NeoForge build — local jar from libs/ directory (voxy-neoforge 0.4.0, MC 1.21.1)
     // Used for compile-time only; the mixin applies at runtime when Voxy is installed.
-    compileOnly files('libs/voxy-neoforge-0.4.0.jar')
+    compileOnly files('libs/neo-voxy-0.4.11.jar')
 }
 
 processResources {
